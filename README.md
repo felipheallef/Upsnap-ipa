@@ -51,8 +51,8 @@ Home Screen or on the Lock Screen.
 1. Open `UpSnap.xcodeproj`.
 2. Select the **UpSnap** target › Signing & Capabilities › choose your Team (a free personal Apple ID works).
    Do the same for the **UpSnapWidgets** target.
-3. If Xcode reports that the bundle ID is taken, change `com.huy.upsnap` to your own ID in **both targets**
-   (the widget must be `<app-id>.widgets`). Then change the App Group `group.com.huy.upsnap` in
+3. If Xcode reports that the bundle ID is taken, change `br.com.orbytis.upsnap` to your own ID in **both targets**
+   (the widget must be `<app-id>.widgets`). Then change the App Group `group.br.com.orbytis.upsnap` in
    `Config/*.entitlements` and in `Shared/AppConfig.swift` to match.
 4. Connect your iPhone, select it as the run destination and press Run.
 

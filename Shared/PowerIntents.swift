@@ -2,8 +2,8 @@ import AppIntents
 import WidgetKit
 
 enum ControlKind {
-    static let wake = "com.huy.upsnap.control.wake"
-    static let toggle = "com.huy.upsnap.control.toggle"
+    static let wake = "br.com.orbytis.upsnap.control.wake"
+    static let toggle = "br.com.orbytis.upsnap.control.toggle"
 }
 
 /// Bật máy (Wake-on-LAN). Dùng cho nút Control Center, Shortcuts và Siri.

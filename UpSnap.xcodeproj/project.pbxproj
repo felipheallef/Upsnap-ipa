@@ -40,10 +40,26 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		AA0000000000000000001F01 /* UpSnap */ = {isa = PBXFileSystemSynchronizedRootGroup; path = UpSnap; sourceTree = "<group>"; };
-		AA0000000000000000001F02 /* UpSnapWidgets */ = {isa = PBXFileSystemSynchronizedRootGroup; path = UpSnapWidgets; sourceTree = "<group>"; };
-		AA0000000000000000001F03 /* Shared */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Shared; sourceTree = "<group>"; };
-		AA0000000000000000001F04 /* Config */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Config; sourceTree = "<group>"; };
+		AA0000000000000000001F01 /* UpSnap */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UpSnap;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000001F02 /* UpSnapWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UpSnapWidgets;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000001F03 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000001F04 /* Config */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Config;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -270,12 +286,13 @@
 				CODE_SIGN_ENTITLEMENTS = Config/UpSnap.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 439Y2L3LSG;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/UpSnap-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = UpSnap;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "UpSnap cần truy cập mạng nội bộ để kết nối tới máy chủ UpSnap trên NAS.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -286,7 +303,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.huy.upsnap;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.orbytis.upsnap;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -302,12 +319,13 @@
 				CODE_SIGN_ENTITLEMENTS = Config/UpSnap.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 439Y2L3LSG;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/UpSnap-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = UpSnap;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "UpSnap cần truy cập mạng nội bộ để kết nối tới máy chủ UpSnap trên NAS.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -318,7 +336,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.huy.upsnap;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.orbytis.upsnap;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -332,7 +350,7 @@
 				CODE_SIGN_ENTITLEMENTS = Config/UpSnapWidgets.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 439Y2L3LSG;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/UpSnapWidgets-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = UpSnap;
@@ -342,7 +360,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.huy.upsnap.widgets;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.orbytis.upsnap.widgets;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -357,7 +375,7 @@
 				CODE_SIGN_ENTITLEMENTS = Config/UpSnapWidgets.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 439Y2L3LSG;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/UpSnapWidgets-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = UpSnap;
@@ -367,7 +385,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.huy.upsnap.widgets;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.orbytis.upsnap.widgets;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;

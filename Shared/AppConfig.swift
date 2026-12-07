@@ -4,10 +4,10 @@ import Foundation
 /// Nếu đổi Bundle ID / App Group, nhớ sửa cả trong Config/*.entitlements.
 enum AppConfig {
     /// App Group mặc định (khi ký bằng Xcode).
-    static let defaultAppGroup = "group.com.huy.upsnap"
+    static let defaultAppGroup = "group.br.com.orbytis.upsnap"
 
     /// App Group thực tế. AltStore / SideStore đổi tên group khi ký lại
-    /// (vd. "group.com.huy.upsnap.ABCDE12345") và ghi tên mới vào khoá `ALTAppGroups` trong Info.plist.
+    /// (vd. "group.br.com.orbytis.upsnap.ABCDE12345") và ghi tên mới vào khoá `ALTAppGroups` trong Info.plist.
     /// Widget extension đọc thêm Info.plist của app chứa nó (PlugIns/X.appex -> X.app).
     static let appGroup: String = {
         var bundles = [Bundle.main]
@@ -23,7 +23,7 @@ enum AppConfig {
         }
         return defaultAppGroup
     }()
-    static let keychainService = "com.huy.upsnap.credentials"
+    static let keychainService = "br.com.orbytis.upsnap.credentials"
     /// Repo GitHub của app (link "bởi huy" trong Cài đặt).
     static let repoURL = URL(string: "https://github.com/haquanghuy2908/Upsnap-ipa")!
 

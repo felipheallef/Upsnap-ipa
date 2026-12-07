@@ -217,7 +217,7 @@ struct DeviceWidgetView: View {
 
 struct DeviceWidget: Widget {
     var body: some WidgetConfiguration {
-        AppIntentConfiguration(kind: "com.huy.upsnap.widget.device", intent: SelectDeviceWidgetIntent.self,
+        AppIntentConfiguration(kind: "br.com.orbytis.upsnap.widget.device", intent: SelectDeviceWidgetIntent.self,
                                provider: DeviceWidgetProvider()) { entry in
             DeviceWidgetView(entry: entry)
                 .environment(\.locale, AppLanguage.current.locale)
@@ -330,7 +330,7 @@ struct DeviceListWidgetView: View {
 
 struct DeviceListWidget: Widget {
     var body: some WidgetConfiguration {
-        StaticConfiguration(kind: "com.huy.upsnap.widget.list", provider: DeviceListProvider()) { entry in
+        StaticConfiguration(kind: "br.com.orbytis.upsnap.widget.list", provider: DeviceListProvider()) { entry in
             DeviceListWidgetView(entry: entry)
                 .environment(\.locale, AppLanguage.current.locale)
                 .containerBackground(.fill.tertiary, for: .widget)
