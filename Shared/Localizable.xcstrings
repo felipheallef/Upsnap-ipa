@@ -1,2412 +1,2414 @@
 {
-  "sourceLanguage": "vi",
-  "strings": {
-    " · Được tạo máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": " · Can create devices"
+  "sourceLanguage" : "vi",
+  "strings" : {
+    " · Được tạo máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " · Can create devices"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": " · Được tạo máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " · Được tạo máy"
           }
         }
       }
     },
-    "%@": {
-      "shouldTranslate": false
+    "· +%lld" : {
+      "shouldTranslate" : false
     },
-    "%@ · %@": {
-      "shouldTranslate": false
+    "@every 1h" : {
+      "shouldTranslate" : false
     },
-    "%lld giờ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld h"
+    "@every 3s" : {
+      "shouldTranslate" : false
+    },
+    "%@" : {
+      "shouldTranslate" : false
+    },
+    "%@ · %@" : {
+      "shouldTranslate" : false
+    },
+    "%lld giờ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld h"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld giờ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld giờ"
           }
         }
       }
     },
-    "%lld ngày": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld d"
+    "%lld ngày" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld d"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld ngày"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld ngày"
           }
         }
       }
     },
-    "%lld ph": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld min"
+    "%lld ph" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld min"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld ph"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld ph"
           }
         }
       }
     },
-    "%lld/%lld đang bật": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld/%lld on"
+    "%lld/%lld đang bật" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld/%lld on"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld/%lld đang bật"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld/%lld đang bật"
           }
         }
       }
     },
-    "+%lld máy khác": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "+%lld more"
+    "+%lld máy khác" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld more"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "+%lld máy khác"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld máy khác"
           }
         }
       }
     },
-    "0": {
-      "shouldTranslate": false
+    "0" : {
+      "shouldTranslate" : false
     },
-    "0 23 * * *": {
-      "shouldTranslate": false
+    "0 8 * * 1-5" : {
+      "shouldTranslate" : false
     },
-    "0 8 * * 1-5": {
-      "shouldTranslate": false
+    "0 23 * * *" : {
+      "shouldTranslate" : false
     },
-    "@every 1h": {
-      "shouldTranslate": false
-    },
-    "@every 3s": {
-      "shouldTranslate": false
-    },
-    "Bàn phím và một số nút hệ thống sẽ đổi ngôn ngữ sau khi mở lại app.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The keyboard and some system buttons switch language after you reopen the app."
+    "Bàn phím và một số nút hệ thống sẽ đổi ngôn ngữ sau khi mở lại app." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The keyboard and some system buttons switch language after you reopen the app."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bàn phím và một số nút hệ thống sẽ đổi ngôn ngữ sau khi mở lại app."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bàn phím và một số nút hệ thống sẽ đổi ngôn ngữ sau khi mở lại app."
           }
         }
       }
     },
-    "Bật": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "On"
+    "Bật" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bật"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật"
           }
         }
       }
     },
-    "Bật ${device}": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Turn on ${device}"
+    "Bật / Tắt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power on / off"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bật ${device}"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật / Tắt"
           }
         }
       }
     },
-    "Bật / Tắt": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Power on / off"
+    "Bật ${device}" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn on ${device}"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bật / Tắt"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật ${device}"
           }
         }
       }
     },
-    "Bật máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wake"
+    "Bật máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wake"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bật máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật máy"
           }
         }
       }
     },
-    "Bật máy tính": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wake Computer"
+    "Bật máy tính" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wake Computer"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bật máy tính"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật máy tính"
           }
         }
       }
     },
-    "Bật máy tính từ xa qua máy chủ UpSnap của bạn": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wake your computers remotely through your UpSnap server"
+    "Bật máy tính từ xa qua máy chủ UpSnap của bạn" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wake your computers remotely through your UpSnap server"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bật máy tính từ xa qua máy chủ UpSnap của bạn"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật máy tính từ xa qua máy chủ UpSnap của bạn"
           }
         }
       }
     },
-    "Bật/Tắt máy tính": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Turn Computer On/Off"
+    "Bật/Tắt máy tính" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn Computer On/Off"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bật/Tắt máy tính"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật/Tắt máy tính"
           }
         }
       }
     },
-    "Bật/tắt máy tính qua UpSnap. Tắt máy cần cấu hình Shutdown command.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Turn a computer on/off via UpSnap. Shutting down requires a shutdown command."
+    "Bật/tắt máy tính qua UpSnap. Tắt máy cần cấu hình Shutdown command." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn a computer on/off via UpSnap. Shutting down requires a shutdown command."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bật/tắt máy tính qua UpSnap. Tắt máy cần cấu hình Shutdown command."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật/tắt máy tính qua UpSnap. Tắt máy cần cấu hình Shutdown command."
           }
         }
       }
     },
-    "Chi tiết log": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Log Details"
+    "Cài đặt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chi tiết log"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cài đặt"
           }
         }
       }
     },
-    "Chu kỳ ping (cron)": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ping interval (cron)"
+    "Cài đặt nâng cao trên web" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Advanced settings on the web"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chu kỳ ping (cron)"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cài đặt nâng cao trên web"
           }
         }
       }
     },
-    "Chu kỳ theo dõi IP (cron)": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "IP tracking interval (cron)"
+    "Chạm để chọn máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap to choose"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chu kỳ theo dõi IP (cron)"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chạm để chọn máy"
           }
         }
       }
     },
-    "Chưa chọn máy tính. Nhấn giữ nút trong Control Center để chọn.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No computer selected. Long-press the control in Control Center to choose one."
+    "Chạm vào người dùng để phân quyền từng thiết bị. Vuốt trái để xoá." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap a user to set per-device permissions. Swipe left to delete."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chưa chọn máy tính. Nhấn giữ nút trong Control Center để chọn."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chạm vào người dùng để phân quyền từng thiết bị. Vuốt trái để xoá."
           }
         }
       }
     },
-    "Chưa có máy nào": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No Devices"
+    "Chạm vào nút vừa thêm để chọn máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap the new control to choose a computer"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chưa có máy nào"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chạm vào nút vừa thêm để chọn máy"
           }
         }
       }
     },
-    "Chưa có người dùng": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No Users"
+    "Chỉ log UpSnap" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UpSnap logs only"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chưa có người dùng"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chỉ log UpSnap"
           }
         }
       }
     },
-    "Chưa có thiết bị": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No devices"
+    "Chi tiết log" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Log Details"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chưa có thiết bị"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chi tiết log"
           }
         }
       }
     },
-    "Chưa đăng nhập. Hãy mở app UpSnap để đăng nhập.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not signed in. Open the UpSnap app to sign in."
+    "Chờ & xác nhận" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timeouts & confirmation"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chưa đăng nhập. Hãy mở app UpSnap để đăng nhập."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chờ & xác nhận"
           }
         }
       }
     },
-    "Chạm vào người dùng để phân quyền từng thiết bị. Vuốt trái để xoá.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap a user to set per-device permissions. Swipe left to delete."
+    "Chọn hết" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select all"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chạm vào người dùng để phân quyền từng thiết bị. Vuốt trái để xoá."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn hết"
           }
         }
       }
     },
-    "Chạm vào nút vừa thêm để chọn máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap the new control to choose a computer"
+    "Chọn máy tính" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose Computer"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chạm vào nút vừa thêm để chọn máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn máy tính"
           }
         }
       }
     },
-    "Chạm để chọn máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap to choose"
+    "Chọn máy tính hiển thị trên widget." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose the computer shown in the widget."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chạm để chọn máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn máy tính hiển thị trên widget."
           }
         }
       }
     },
-    "Chỉ log UpSnap": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "UpSnap logs only"
+    "Chu kỳ ping (cron)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ping interval (cron)"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chỉ log UpSnap"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chu kỳ ping (cron)"
           }
         }
       }
     },
-    "Chọn hết": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Select all"
+    "Chu kỳ theo dõi IP (cron)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IP tracking interval (cron)"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chọn hết"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chu kỳ theo dõi IP (cron)"
           }
         }
       }
     },
-    "Chọn máy tính": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Choose Computer"
+    "Chưa chọn máy tính. Nhấn giữ nút trong Control Center để chọn." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No computer selected. Long-press the control in Control Center to choose one."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chọn máy tính"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa chọn máy tính. Nhấn giữ nút trong Control Center để chọn."
           }
         }
       }
     },
-    "Chọn máy tính hiển thị trên widget.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Choose the computer shown in the widget."
+    "Chưa có máy nào" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Devices"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chọn máy tính hiển thị trên widget."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có máy nào"
           }
         }
       }
     },
-    "Chờ & xác nhận": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Timeouts & confirmation"
+    "Chưa có người dùng" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Users"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chờ & xác nhận"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có người dùng"
           }
         }
       }
     },
-    "Cron bật máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wake cron"
+    "Chưa có thiết bị" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No devices"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cron bật máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có thiết bị"
           }
         }
       }
     },
-    "Cron tắt máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shutdown cron"
+    "Chưa đăng nhập. Hãy mở app UpSnap để đăng nhập." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not signed in. Open the UpSnap app to sign in."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cron tắt máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa đăng nhập. Hãy mở app UpSnap để đăng nhập."
           }
         }
       }
     },
-    "Cài đặt": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Settings"
+    "Công tắc máy tính" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Computer Switch"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cài đặt"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Công tắc máy tính"
           }
         }
       }
     },
-    "Cài đặt nâng cao trên web": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Advanced settings on the web"
+    "Cron bật máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wake cron"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cài đặt nâng cao trên web"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cron bật máy"
           }
         }
       }
     },
-    "Công tắc máy tính": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Computer Switch"
+    "Cron tắt máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shutdown cron"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Công tắc máy tính"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cron tắt máy"
           }
         }
       }
     },
-    "Cú pháp cron: phút giờ ngày tháng thứ. Ví dụ \"0 8 * * 1-5\" = 8:00 thứ 2–6.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cron syntax: minute hour day month weekday. E.g. \"0 8 * * 1-5\" = 8:00 Mon–Fri."
+    "Cú pháp cron: phút giờ ngày tháng thứ. Ví dụ \"0 8 * * 1-5\" = 8:00 thứ 2–6." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cron syntax: minute hour day month weekday. E.g. \"0 8 * * 1-5\" = 8:00 Mon–Fri."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cú pháp cron: phút giờ ngày tháng thứ. Ví dụ \"0 8 * * 1-5\" = 8:00 thứ 2–6."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cú pháp cron: phút giờ ngày tháng thứ. Ví dụ \"0 8 * * 1-5\" = 8:00 thứ 2–6."
           }
         }
       }
-    },
-    "Debug": {
-      "shouldTranslate": false
     },
-    "Dữ liệu": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Data"
+    "Đã gửi lệnh bật %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sent wake command to %@."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dữ liệu"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã gửi lệnh bật %@."
           }
         }
       }
     },
-    "Email hoặc username": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Email or username"
+    "Đã gửi lệnh tắt %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sent shutdown command to %@."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Email hoặc username"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã gửi lệnh tắt %@."
           }
         }
       }
     },
-    "Error": {
-      "shouldTranslate": false
-    },
-    "Giao diện": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Appearance"
+    "Đã lưu cài đặt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings saved"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Giao diện"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã lưu cài đặt"
           }
         }
       }
     },
-    "Giao diện web": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Web interface"
+    "Đang bật" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Giao diện web"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang bật"
           }
         }
       }
     },
-    "Gửi Wake-on-LAN qua UpSnap.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Send Wake-on-LAN via UpSnap."
+    "Đăng nhập" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign In"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gửi Wake-on-LAN qua UpSnap."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng nhập"
           }
         }
       }
     },
-    "Gửi Wake-on-LAN qua UpSnap. Màu nút cho biết máy đang bật hay tắt.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Send Wake-on-LAN via UpSnap. The icon shows whether the computer is on."
+    "Đang tắt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Off"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gửi Wake-on-LAN qua UpSnap. Màu nút cho biết máy đang bật hay tắt."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang tắt"
           }
         }
       }
     },
-    "Gửi lệnh Wake-on-LAN tới máy tính qua UpSnap.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Send a Wake-on-LAN packet to the computer via UpSnap."
+    "Đang xử lý…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Working…"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gửi lệnh Wake-on-LAN tới máy tính qua UpSnap."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang xử lý…"
           }
         }
       }
     },
-    "Gửi lệnh tắt máy qua UpSnap (cần cấu hình Shutdown command).": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shut down the computer via UpSnap (requires a shutdown command)."
+    "Đăng xuất" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign Out"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gửi lệnh tắt máy qua UpSnap (cần cấu hình Shutdown command)."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng xuất"
           }
         }
       }
     },
-    "Huỷ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cancel"
+    "Đăng xuất khỏi UpSnap?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign out of UpSnap?"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Huỷ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng xuất khỏi UpSnap?"
           }
         }
       }
     },
-    "Hẹn giờ bật máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Scheduled wake"
+    "Debug" : {
+      "shouldTranslate" : false
+    },
+    "Địa chỉ" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Address"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hẹn giờ bật máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Địa chỉ"
           }
         }
       }
     },
-    "Hẹn giờ tắt máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Scheduled shutdown"
+    "Địa chỉ bạn dùng để mở UpSnap trên trình duyệt (IP NAS + port, hoặc tên miền)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The address you use to open UpSnap in a browser (NAS IP + port, or a domain)."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hẹn giờ tắt máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Địa chỉ bạn dùng để mở UpSnap trên trình duyệt (IP NAS + port, hoặc tên miền)."
           }
         }
       }
     },
-    "Hỏi lại trước khi bật": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Confirm before waking"
+    "Địa chỉ IP" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IP address"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hỏi lại trước khi bật"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Địa chỉ IP"
           }
         }
       }
     },
-    "Hỏi lại trước khi tắt": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Confirm before shutdown"
+    "Địa chỉ MAC" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MAC address"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hỏi lại trước khi tắt"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Địa chỉ MAC"
           }
         }
       }
-    },
-    "Info": {
-      "shouldTranslate": false
     },
-    "Không có log": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No Logs"
+    "Địa chỉ máy chủ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server address"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Không có log"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Địa chỉ máy chủ"
           }
         }
       }
     },
-    "Không rõ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unknown"
+    "Địa chỉ máy chủ không hợp lệ." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid server address."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Không rõ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Địa chỉ máy chủ không hợp lệ."
           }
         }
       }
     },
-    "Khởi động lại": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reboot"
+    "Đổi trạng thái %@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status changed %@ · %@"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Khởi động lại"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đổi trạng thái %@ · %@"
           }
         }
       }
     },
-    "Lazy ping": {
-      "shouldTranslate": false
-    },
-    "Lazy ping: chỉ ping thiết bị khi có người đang mở UpSnap.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lazy ping: only ping devices while someone has UpSnap open."
+    "Dữ liệu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lazy ping: chỉ ping thiết bị khi có người đang mở UpSnap."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dữ liệu"
           }
         }
       }
     },
-    "Liên kết": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Link"
+    "Được tạo thiết bị mới" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can create new devices"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Liên kết"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Được tạo thiết bị mới"
           }
         }
       }
     },
-    "Lưu": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Save"
+    "Email hoặc username" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email or username"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lưu"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email hoặc username"
           }
         }
       }
+    },
+    "Error" : {
+      "shouldTranslate" : false
     },
-    "Lệnh bật máy (tuỳ chọn)": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wake command (optional)"
+    "Giao diện" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appearance"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lệnh bật máy (tuỳ chọn)"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giao diện"
           }
         }
       }
     },
-    "Lệnh chạy trên máy chủ UpSnap (NAS). Cần lệnh tắt máy để dùng Tắt máy / Khởi động lại.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commands run on the UpSnap server (NAS). A shutdown command is required for Shut Down / Reboot."
+    "Giao diện web" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Web interface"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lệnh chạy trên máy chủ UpSnap (NAS). Cần lệnh tắt máy để dùng Tắt máy / Khởi động lại."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giao diện web"
           }
         }
       }
     },
-    "Lệnh ping (tuỳ chọn)": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ping command (optional)"
+    "Gửi lệnh tắt máy qua UpSnap (cần cấu hình Shutdown command)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shut down the computer via UpSnap (requires a shutdown command)."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lệnh ping (tuỳ chọn)"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi lệnh tắt máy qua UpSnap (cần cấu hình Shutdown command)."
           }
         }
       }
     },
-    "Lệnh tuỳ chỉnh": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Custom commands"
+    "Gửi lệnh Wake-on-LAN tới máy tính qua UpSnap." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send a Wake-on-LAN packet to the computer via UpSnap."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lệnh tuỳ chỉnh"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi lệnh Wake-on-LAN tới máy tính qua UpSnap."
           }
         }
       }
     },
-    "Lệnh tắt máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shutdown command"
+    "Gửi Wake-on-LAN qua UpSnap." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send Wake-on-LAN via UpSnap."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lệnh tắt máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi Wake-on-LAN qua UpSnap."
           }
         }
       }
     },
-    "Lịch hẹn giờ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Schedule"
+    "Gửi Wake-on-LAN qua UpSnap. Màu nút cho biết máy đang bật hay tắt." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send Wake-on-LAN via UpSnap. The icon shows whether the computer is on."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lịch hẹn giờ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi Wake-on-LAN qua UpSnap. Màu nút cho biết máy đang bật hay tắt."
           }
         }
       }
     },
-    "Lỗi %lld: %@": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Error %lld: %@"
+    "Hẹn giờ bật máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scheduled wake"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lỗi %lld: %@"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hẹn giờ bật máy"
           }
         }
       }
     },
-    "Máy chủ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Server"
+    "Hẹn giờ tắt máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scheduled shutdown"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Máy chủ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hẹn giờ tắt máy"
           }
         }
       }
     },
-    "Máy chủ UpSnap": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "UpSnap server"
+    "Hỏi lại trước khi bật" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirm before waking"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Máy chủ UpSnap"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hỏi lại trước khi bật"
           }
         }
       }
     },
-    "Máy tính": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Computer"
+    "Hỏi lại trước khi tắt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirm before shutdown"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Máy tính"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hỏi lại trước khi tắt"
           }
         }
       }
+    },
+    "http://192.168.1.10:8090" : {
+      "shouldTranslate" : false
+    },
+    "huy" : {
+      "shouldTranslate" : false
     },
-    "Mô tả": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Description"
+    "Huỷ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mô tả"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huỷ"
           }
         }
       }
     },
-    "Mất kết nối": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Offline"
+    "Info" : {
+      "shouldTranslate" : false
+    },
+    "Khởi động lại" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reboot"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mất kết nối"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khởi động lại"
           }
         }
       }
     },
-    "Mật khẩu": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Password"
+    "Không có log" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Logs"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mật khẩu"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không có log"
           }
         }
       }
     },
-    "Mật khẩu (tối thiểu 8 ký tự)": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Password (at least 8 characters)"
+    "Không rõ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mật khẩu (tối thiểu 8 ký tự)"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không rõ"
           }
         }
       }
     },
-    "Mặc định dùng Wake-on-LAN": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Defaults to Wake-on-LAN"
+    "Lazy ping" : {
+      "shouldTranslate" : false
+    },
+    "Lazy ping: chỉ ping thiết bị khi có người đang mở UpSnap." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lazy ping: only ping devices while someone has UpSnap open."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mặc định dùng Wake-on-LAN"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lazy ping: chỉ ping thiết bị khi có người đang mở UpSnap."
           }
         }
       }
     },
-    "Mặc định dùng ping": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Defaults to ping"
+    "Lệnh bật máy (tuỳ chọn)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wake command (optional)"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mặc định dùng ping"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lệnh bật máy (tuỳ chọn)"
           }
         }
       }
     },
-    "Mẹo: thêm nút bật máy vào Control Center — mở Control Center › nhấn giữ › Thêm điều khiển › tìm \"UpSnap\".": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tip: add a wake button to Control Center — open Control Center › long-press › Add a Control › search \"UpSnap\"."
+    "Lệnh chạy trên máy chủ UpSnap (NAS). Cần lệnh tắt máy để dùng Tắt máy / Khởi động lại." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commands run on the UpSnap server (NAS). A shutdown command is required for Shut Down / Reboot."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mẹo: thêm nút bật máy vào Control Center — mở Control Center › nhấn giữ › Thêm điều khiển › tìm \"UpSnap\"."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lệnh chạy trên máy chủ UpSnap (NAS). Cần lệnh tắt máy để dùng Tắt máy / Khởi động lại."
           }
         }
       }
     },
-    "Mở app UpSnap để đăng nhập": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Open UpSnap to sign in"
+    "Lệnh ping (tuỳ chọn)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ping command (optional)"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mở app UpSnap để đăng nhập"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lệnh ping (tuỳ chọn)"
           }
         }
       }
     },
-    "Mở giao diện web": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Open web interface"
+    "Lệnh tắt máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shutdown command"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mở giao diện web"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lệnh tắt máy"
           }
         }
       }
     },
-    "Mở liên kết": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Open link"
+    "Lệnh tuỳ chỉnh" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom commands"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mở liên kết"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lệnh tuỳ chỉnh"
           }
         }
       }
     },
-    "Mức độ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Level"
+    "Lịch hẹn giờ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schedule"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mức độ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lịch hẹn giờ"
           }
         }
       }
-    },
-    "Netmask": {
-      "shouldTranslate": false
     },
-    "Ngôn ngữ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Language"
+    "Liên kết" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ngôn ngữ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liên kết"
           }
         }
       }
     },
-    "Người dùng": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Users"
+    "Lỗi %lld: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error %lld: %@"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Người dùng"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lỗi %lld: %@"
           }
         }
       }
     },
-    "Người dùng mới": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "New User"
+    "Lưu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Người dùng mới"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lưu"
           }
         }
       }
     },
-    "Ngủ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sleep"
+    "Mặc định dùng ping" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Defaults to ping"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ngủ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mặc định dùng ping"
           }
         }
       }
     },
-    "Nhấn + để tạo người dùng mới.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap + to create a user."
+    "Mặc định dùng Wake-on-LAN" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Defaults to Wake-on-LAN"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nhấn + để tạo người dùng mới."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mặc định dùng Wake-on-LAN"
           }
         }
       }
     },
-    "Nhấn giữ vùng trống › \"Thêm điều khiển\"": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Long-press an empty area › \"Add a Control\""
+    "Mất kết nối" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offline"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nhấn giữ vùng trống › \"Thêm điều khiển\""
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mất kết nối"
           }
         }
       }
     },
-    "Nhấn giữ › Sửa tiện ích để chọn máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Long-press › Edit Widget to choose a computer"
+    "Mật khẩu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Password"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nhấn giữ › Sửa tiện ích để chọn máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mật khẩu"
           }
         }
       }
     },
-    "Nhật ký": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Logs"
+    "Mật khẩu (tối thiểu 8 ký tự)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Password (at least 8 characters)"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nhật ký"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mật khẩu (tối thiểu 8 ký tự)"
           }
         }
       }
     },
-    "Phiên đăng nhập đã hết hạn. Hãy mở app UpSnap.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Your session has expired. Open the UpSnap app."
+    "Máy chủ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Phiên đăng nhập đã hết hạn. Hãy mở app UpSnap."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy chủ"
           }
         }
       }
     },
-    "Phản hồi từ máy chủ không hợp lệ.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Invalid response from the server."
+    "Máy chủ ngoài mạng nội bộ phải dùng https://. Hãy dùng HTTPS hoặc kết nối qua VPN." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Servers outside your local network must use https://. Use HTTPS or connect through a VPN."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Phản hồi từ máy chủ không hợp lệ."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy chủ ngoài mạng nội bộ phải dùng https://. Hãy dùng HTTPS hoặc kết nối qua VPN."
           }
         }
       }
     },
-    "Ports, nhóm, Sleep-on-LAN, mật khẩu WoL… chỉnh trên giao diện web.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ports, groups, Sleep-on-LAN, WoL password… are edited in the web interface."
+    "Máy chủ UpSnap" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UpSnap server"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ports, nhóm, Sleep-on-LAN, mật khẩu WoL… chỉnh trên giao diện web."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy chủ UpSnap"
           }
         }
       }
     },
-    "Quản trị viên": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Administrator"
+    "Máy tính" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Computer"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Quản trị viên"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy tính"
           }
         }
       }
     },
-    "Sau khi tạo, chạm vào người dùng để cấp quyền cho từng thiết bị.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "After creating, tap the user to grant per-device permissions."
+    "Mẹo: thêm nút bật máy vào Control Center — mở Control Center › nhấn giữ › Thêm điều khiển › tìm \"UpSnap\"." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tip: add a wake button to Control Center — open Control Center › long-press › Add a Control › search \"UpSnap\"."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sau khi tạo, chạm vào người dùng để cấp quyền cho từng thiết bị."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mẹo: thêm nút bật máy vào Control Center — mở Control Center › nhấn giữ › Thêm điều khiển › tìm \"UpSnap\"."
           }
         }
       }
     },
-    "Sáng": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Light"
+    "Mở app UpSnap để đăng nhập" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open UpSnap to sign in"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sáng"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở app UpSnap để đăng nhập"
           }
         }
       }
     },
-    "Sửa": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Edit"
+    "Mở giao diện web" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open web interface"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sửa"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở giao diện web"
           }
         }
       }
     },
-    "Thao tác này không thể hoàn tác.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "This cannot be undone."
+    "Mở liên kết" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open link"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thao tác này không thể hoàn tác."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở liên kết"
           }
         }
       }
     },
-    "Theo máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "System"
+    "Mô tả" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Description"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Theo máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mô tả"
           }
         }
       }
     },
-    "Thiết bị": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Devices"
+    "Mức độ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Level"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thiết bị"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mức độ"
           }
         }
       }
     },
-    "Thêm": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add"
+    "net rpc shutdown -I 192.168.1.10 -U user%pass" : {
+      "shouldTranslate" : false
+    },
+    "Netmask" : {
+      "shouldTranslate" : false
+    },
+    "Ngôn ngữ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thêm"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ngôn ngữ"
           }
         }
       }
     },
-    "Thêm máy trên giao diện web UpSnap, hoặc kiểm tra quyền của tài khoản.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add devices in the UpSnap web interface, or check your account permissions."
+    "Ngủ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thêm máy trên giao diện web UpSnap, hoặc kiểm tra quyền của tài khoản."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ngủ"
           }
         }
       }
     },
-    "Thêm vào Control Center": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add to Control Center"
+    "Người dùng" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Users"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thêm vào Control Center"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Người dùng"
           }
         }
       }
     },
-    "Thông tin chung": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "General"
+    "Người dùng mới" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New User"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thông tin chung"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Người dùng mới"
           }
         }
       }
     },
-    "Thời gian": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Time"
+    "Nhấn + để tạo người dùng mới." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap + to create a user."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thời gian"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấn + để tạo người dùng mới."
           }
         }
       }
     },
-    "Thời gian chờ bật (giây)": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wake timeout (seconds)"
+    "Nhấn giữ › Sửa tiện ích để chọn máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Long-press › Edit Widget to choose a computer"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thời gian chờ bật (giây)"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấn giữ › Sửa tiện ích để chọn máy"
           }
         }
       }
     },
-    "Thời gian chờ tắt (giây)": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shutdown timeout (seconds)"
+    "Nhấn giữ vùng trống › \"Thêm điều khiển\"" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Long-press an empty area › \"Add a Control\""
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thời gian chờ tắt (giây)"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấn giữ vùng trống › \"Thêm điều khiển\""
           }
         }
       }
     },
-    "Tiêu đề website": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Website title"
+    "Nhật ký" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Logs"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tiêu đề website"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhật ký"
           }
         }
       }
     },
-    "Trang chủ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Home"
+    "Phản hồi từ máy chủ không hợp lệ." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid response from the server."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Trang chủ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phản hồi từ máy chủ không hợp lệ."
           }
         }
       }
     },
-    "Trạng thái một máy và nút bật nhanh.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "One computer's status with a quick wake button."
+    "Phiên đăng nhập đã hết hạn. Hãy mở app UpSnap." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your session has expired. Open the UpSnap app."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Trạng thái một máy và nút bật nhanh."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phiên đăng nhập đã hết hạn. Hãy mở app UpSnap."
           }
         }
       }
     },
-    "Trạng thái tất cả máy và nút bật nhanh.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Status of all computers with quick wake buttons."
+    "Ports, nhóm, Sleep-on-LAN, mật khẩu WoL… chỉnh trên giao diện web." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ports, groups, Sleep-on-LAN, WoL password… are edited in the web interface."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Trạng thái tất cả máy và nút bật nhanh."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ports, nhóm, Sleep-on-LAN, mật khẩu WoL… chỉnh trên giao diện web."
           }
         }
       }
     },
-    "Tài khoản": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Account"
+    "Quản trị viên" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Administrator"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tài khoản"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quản trị viên"
           }
         }
       }
     },
-    "Tên": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Name"
+    "Sáng" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tên"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sáng"
           }
         }
       }
     },
-    "Tên đăng nhập": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Username"
+    "Sau khi tạo, chạm vào người dùng để cấp quyền cho từng thiết bị." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After creating, tap the user to grant per-device permissions."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tên đăng nhập"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sau khi tạo, chạm vào người dùng để cấp quyền cho từng thiết bị."
           }
         }
       }
     },
-    "Tìm \"UpSnap\", chọn \"Bật máy tính\" hoặc \"Công tắc máy tính\"": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Search \"UpSnap\" and pick \"Wake Computer\" or \"Computer Switch\""
+    "Sửa" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tìm \"UpSnap\", chọn \"Bật máy tính\" hoặc \"Công tắc máy tính\""
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sửa"
           }
         }
       }
     },
-    "Tìm trong log": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Search logs"
+    "Tài khoản" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tìm trong log"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tài khoản"
           }
         }
       }
     },
-    "Tạo": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Create"
+    "Tạo" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tạo"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tạo"
           }
         }
       }
     },
-    "Tất cả": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All"
+    "Tắt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Off"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tất cả"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tắt"
           }
         }
       }
     },
-    "Tắt": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Off"
+    "Tắt ${device}" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shut down ${device}"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tắt"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tắt ${device}"
           }
         }
       }
     },
-    "Tắt ${device}": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shut down ${device}"
+    "Tất cả" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tắt ${device}"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tất cả"
           }
         }
       }
     },
-    "Tắt máy": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shut Down"
+    "Tắt máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shut Down"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tắt máy"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tắt máy"
           }
         }
       }
     },
-    "Tắt máy tính": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shut Down Computer"
+    "Tắt máy tính" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shut Down Computer"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tắt máy tính"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tắt máy tính"
           }
         }
       }
     },
-    "Tối": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dark"
+    "Tên" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tối"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tên"
           }
         }
       }
-    },
-    "UpSnap": {
-      "shouldTranslate": false
     },
-    "UpSnap cho iOS %@ bởi": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "UpSnap for iOS %@ by"
+    "Tên đăng nhập" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Username"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "UpSnap cho iOS %@ bởi"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tên đăng nhập"
           }
         }
       }
     },
-    "Vai trò": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Role"
+    "Thao tác này không thể hoàn tác." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This cannot be undone."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vai trò"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thao tác này không thể hoàn tác."
           }
         }
       }
     },
-    "Vuốt xuống từ góc phải trên để mở Control Center": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Swipe down from the top-right corner to open Control Center"
+    "Thêm" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vuốt xuống từ góc phải trên để mở Control Center"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm"
           }
         }
       }
     },
-    "Warn": {
-      "shouldTranslate": false
-    },
-    "Xem": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "View"
+    "Thêm máy trên giao diện web UpSnap, hoặc kiểm tra quyền của tài khoản." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add devices in the UpSnap web interface, or check your account permissions."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xem"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm máy trên giao diện web UpSnap, hoặc kiểm tra quyền của tài khoản."
           }
         }
       }
     },
-    "Xem %lld/%lld · Bật/tắt %lld/%lld": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "View %lld/%lld · Power %lld/%lld"
+    "Thêm vào Control Center" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add to Control Center"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xem %lld/%lld · Bật/tắt %lld/%lld"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm vào Control Center"
           }
         }
       }
     },
-    "Xong": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Done"
+    "Theo máy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xong"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theo máy"
           }
         }
       }
     },
-    "Xoá": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete"
+    "Thiết bị" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Devices"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xoá"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thiết bị"
           }
         }
       }
     },
-    "Xoá %@?": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete %@?"
+    "Thời gian" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xoá %@?"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thời gian"
           }
         }
       }
     },
-    "Xoá người dùng %@?": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete user %@?"
+    "Thời gian chờ bật (giây)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wake timeout (seconds)"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xoá người dùng %@?"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thời gian chờ bật (giây)"
           }
         }
       }
     },
-    "Xoá thiết bị": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete Device"
+    "Thời gian chờ tắt (giây)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shutdown timeout (seconds)"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xoá thiết bị"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thời gian chờ tắt (giây)"
           }
         }
       }
-    },
-    "http://192.168.1.10:8090": {
-      "shouldTranslate": false
-    },
-    "huy": {
-      "shouldTranslate": false
     },
-    "net rpc shutdown -I 192.168.1.10 -U user%pass": {
-      "shouldTranslate": false
-    },
-    "vừa xong": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "just now"
+    "Thông tin chung" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "vừa xong"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thông tin chung"
           }
         }
       }
     },
-    "Đang bật": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "On"
+    "Tiêu đề website" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Website title"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đang bật"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiêu đề website"
           }
         }
       }
     },
-    "Đang tắt": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Off"
+    "Tìm \"UpSnap\", chọn \"Bật máy tính\" hoặc \"Công tắc máy tính\"" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search \"UpSnap\" and pick \"Wake Computer\" or \"Computer Switch\""
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đang tắt"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm \"UpSnap\", chọn \"Bật máy tính\" hoặc \"Công tắc máy tính\""
           }
         }
       }
     },
-    "Đang xử lý…": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Working…"
+    "Tìm trong log" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search logs"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đang xử lý…"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm trong log"
           }
         }
       }
     },
-    "Đã gửi lệnh bật %@.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sent wake command to %@."
+    "Tối" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dark"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đã gửi lệnh bật %@."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tối"
           }
         }
       }
     },
-    "Đã gửi lệnh tắt %@.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sent shutdown command to %@."
+    "Trang chủ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đã gửi lệnh tắt %@."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trang chủ"
           }
         }
       }
     },
-    "Đã lưu cài đặt": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Settings saved"
+    "Trạng thái một máy và nút bật nhanh." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One computer's status with a quick wake button."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đã lưu cài đặt"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trạng thái một máy và nút bật nhanh."
           }
         }
       }
     },
-    "Đăng nhập": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sign In"
+    "Trạng thái tất cả máy và nút bật nhanh." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status of all computers with quick wake buttons."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đăng nhập"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trạng thái tất cả máy và nút bật nhanh."
           }
         }
       }
+    },
+    "UpSnap" : {
+      "shouldTranslate" : false
     },
-    "Đăng xuất": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sign Out"
+    "UpSnap cho iOS %@ bởi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UpSnap for iOS %@ by"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đăng xuất"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UpSnap cho iOS %@ bởi"
           }
         }
       }
     },
-    "Đăng xuất khỏi UpSnap?": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sign out of UpSnap?"
+    "Vai trò" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Role"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đăng xuất khỏi UpSnap?"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vai trò"
           }
         }
       }
     },
-    "Được tạo thiết bị mới": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Can create new devices"
+    "vừa xong" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "just now"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Được tạo thiết bị mới"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vừa xong"
           }
         }
       }
     },
-    "Địa chỉ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Address"
+    "Vuốt xuống từ góc phải trên để mở Control Center" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swipe down from the top-right corner to open Control Center"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Địa chỉ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vuốt xuống từ góc phải trên để mở Control Center"
           }
         }
       }
     },
-    "Địa chỉ IP": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "IP address"
+    "Warn" : {
+      "shouldTranslate" : false
+    },
+    "Xem" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Địa chỉ IP"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem"
           }
         }
       }
     },
-    "Địa chỉ MAC": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "MAC address"
+    "Xem %lld/%lld · Bật/tắt %lld/%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View %lld/%lld · Power %lld/%lld"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Địa chỉ MAC"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem %lld/%lld · Bật/tắt %lld/%lld"
           }
         }
       }
     },
-    "Địa chỉ bạn dùng để mở UpSnap trên trình duyệt (IP NAS + port, hoặc tên miền).": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The address you use to open UpSnap in a browser (NAS IP + port, or a domain)."
+    "Xoá" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Địa chỉ bạn dùng để mở UpSnap trên trình duyệt (IP NAS + port, hoặc tên miền)."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá"
           }
         }
       }
     },
-    "Địa chỉ máy chủ": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Server address"
+    "Xoá %@?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete %@?"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Địa chỉ máy chủ"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá %@?"
           }
         }
       }
     },
-    "Địa chỉ máy chủ không hợp lệ.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Invalid server address."
+    "Xoá người dùng %@?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete user %@?"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Địa chỉ máy chủ không hợp lệ."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá người dùng %@?"
           }
         }
       }
     },
-    "Đổi trạng thái %@ · %@": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Status changed %@ · %@"
+    "Xoá thiết bị" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete Device"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đổi trạng thái %@ · %@"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá thiết bị"
           }
         }
       }
-    },
-    "· +%lld": {
-      "shouldTranslate": false
     },
-    "Máy chủ ngoài mạng nội bộ phải dùng https://. Hãy dùng HTTPS hoặc kết nối qua VPN.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Servers outside your local network must use https://. Use HTTPS or connect through a VPN."
+    "Xong" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Máy chủ ngoài mạng nội bộ phải dùng https://. Hãy dùng HTTPS hoặc kết nối qua VPN."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xong"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

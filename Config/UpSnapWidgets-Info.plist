@@ -13,6 +13,6 @@
 		<string>com.apple.widgetkit-extension</string>
 	</dict>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>UpSnap cần truy cập mạng nội bộ để kết nối tới máy chủ UpSnap trên NAS.</string>
+	<string>UpSnap needs access to your local network to connect to your UpSnap server.</string>
 </dict>
 </plist>

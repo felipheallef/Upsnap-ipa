@@ -292,7 +292,7 @@
 				INFOPLIST_FILE = "Config/UpSnap-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = UpSnap;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
-				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "UpSnap cần truy cập mạng nội bộ để kết nối tới máy chủ UpSnap trên NAS.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "UpSnap needs access to your local network to connect to your UpSnap server.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -325,7 +325,7 @@
 				INFOPLIST_FILE = "Config/UpSnap-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = UpSnap;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
-				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "UpSnap cần truy cập mạng nội bộ để kết nối tới máy chủ UpSnap trên NAS.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "UpSnap needs access to your local network to connect to your UpSnap server.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
