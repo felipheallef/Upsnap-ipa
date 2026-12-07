@@ -39,7 +39,9 @@ Home Screen or on the Lock Screen.
 
 - iPhone or iPad with **iOS 18** or later (Control Center controls need iOS 18).
 - An UpSnap server reachable from your phone. Outside your home network, use a VPN
-  (Tailscale, WireGuard…) or a public domain.
+  (Tailscale, WireGuard…) or a public domain served over **HTTPS**. Plain `http://` is only allowed
+  for local addresses (IP addresses, `.local` names, names without a dot) so your password never
+  crosses the internet unencrypted.
 - To build: a Mac with **Xcode 16** or later (developed with Xcode 26).
 
 ## Install
@@ -99,8 +101,11 @@ The app uses the same API as the UpSnap web UI:
 - Devices: `GET /api/collections/devices/records`
 - Power: `GET /api/upsnap/{wake|shutdown|sleep|reboot}/{id}?async=true`
 
-Your password is stored in the iOS Keychain. The session token is shared with the widgets through an App Group,
-and the app renews it each time you open it.
+Your password is stored only in the iOS Keychain, on this device (never in backups). The session token is
+shared with the widgets through an App Group, and the app renews it each time you open it.
+
+Shutting down a computer from Siri or the Lock Screen (the *Shut Down Computer* action and the
+*Computer Switch* control) asks you to unlock your phone first. *Wake Computer* works without unlocking.
 
 ## License
 

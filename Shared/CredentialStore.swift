@@ -23,8 +23,12 @@ final class CredentialStore: @unchecked Sendable {
         static let identity = "identity"
         static let collection = "authCollection"
         static let token = "token"
-        static let passwordFallback = "passwordFallback"
+        /// Older versions stored the password here in plain text. Only read to migrate and delete it.
+        static let legacyPasswordFallback = "passwordFallback"
     }
+
+    /// Keychain items stay on this device: not synced, not restored from backups.
+    private static let keychainAccessibility = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
 
     // Ghi vào CẢ App Group (để widget đọc) VÀ UserDefaults riêng của app.
     // Nếu App Group không hoạt động (vd. sideload bằng Apple ID miễn phí), app vẫn nhớ đăng nhập.
@@ -79,7 +83,7 @@ final class CredentialStore: @unchecked Sendable {
     }
 
     func clear() {
-        for key in [Key.serverURL, Key.identity, Key.collection, Key.token, Key.passwordFallback] {
+        for key in [Key.serverURL, Key.identity, Key.collection, Key.token, Key.legacyPasswordFallback] {
             set(nil, key)
         }
         SecItemDelete(keychainQuery(shared: true) as CFDictionary)
@@ -101,24 +105,37 @@ final class CredentialStore: @unchecked Sendable {
         return q
     }
 
+    /// The password is only ever stored in the Keychain. If the shared (App Group) Keychain is not
+    /// available, the widget cannot read it and falls back to the session token, which the app
+    /// renews each time it is opened.
     private func writePassword(_ password: String) {
         let data = Data(password.utf8)
-        var savedShared = false
         for shared in [true, false] {
             let base = keychainQuery(shared: shared)
             SecItemDelete(base as CFDictionary)
             var add = base
             add[kSecValueData as String] = data
-            // Cho phép widget đọc khi máy đã mở khoá ít nhất 1 lần sau khi khởi động.
-            add[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlock
-            let ok = SecItemAdd(add as CFDictionary, nil) == errSecSuccess
-            if shared { savedShared = ok }
+            // Readable by the widget once the device has been unlocked after boot.
+            add[kSecAttrAccessible as String] = Self.keychainAccessibility
+            SecItemAdd(add as CFDictionary, nil)
         }
-        // Widget chạy tiến trình riêng: nếu keychain dùng chung không được thì để widget đọc qua App Group.
-        if savedShared {
-            set(nil, Key.passwordFallback)
-        } else {
-            set(password, Key.passwordFallback)
+        set(nil, Key.legacyPasswordFallback)
+    }
+
+    /// Cleans up data written by older versions. Safe to call on every launch.
+    ///  - Moves a plain-text password out of UserDefaults into the Keychain, then deletes it.
+    ///  - Makes existing Keychain items device-only (they used to be allowed in backups).
+    func migrateLegacyStorage() {
+        if let legacy = string(Key.legacyPasswordFallback) {
+            if readPassword() == nil {
+                writePassword(legacy)
+            } else {
+                set(nil, Key.legacyPasswordFallback)
+            }
+        }
+        let update = [kSecAttrAccessible as String: Self.keychainAccessibility] as CFDictionary
+        for shared in [true, false] {
+            SecItemUpdate(keychainQuery(shared: shared) as CFDictionary, update)
         }
     }
 
@@ -134,7 +151,7 @@ final class CredentialStore: @unchecked Sendable {
                 return password
             }
         }
-        return string(Key.passwordFallback)
+        return nil
     }
 }
 

@@ -33,6 +33,8 @@ struct WakeDeviceIntent: AppIntent {
 struct ShutdownDeviceIntent: AppIntent {
     static let title: LocalizedStringResource = "Tắt máy tính"
     static let description = IntentDescription("Gửi lệnh tắt máy qua UpSnap (cần cấu hình Shutdown command).")
+    /// Shutting a computer down from a locked phone (Siri, Lock Screen) requires unlocking first.
+    static let authenticationPolicy: IntentAuthenticationPolicy = .requiresAuthentication
 
     @Parameter(title: "Máy tính")
     var device: DeviceEntity?
@@ -56,6 +58,8 @@ struct ShutdownDeviceIntent: AppIntent {
 struct SetDevicePowerIntent: SetValueIntent {
     static let title: LocalizedStringResource = "Bật/Tắt máy tính"
     static let isDiscoverable = false
+    /// The switch can shut a computer down, so the Lock Screen control asks to unlock first.
+    static let authenticationPolicy: IntentAuthenticationPolicy = .requiresAuthentication
 
     @Parameter(title: "Máy tính")
     var device: DeviceEntity?

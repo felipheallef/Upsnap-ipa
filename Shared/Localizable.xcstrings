@@ -2390,6 +2390,22 @@
     },
     "· +%lld": {
       "shouldTranslate": false
+    },
+    "Máy chủ ngoài mạng nội bộ phải dùng https://. Hãy dùng HTTPS hoặc kết nối qua VPN.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servers outside your local network must use https://. Use HTTPS or connect through a VPN."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Máy chủ ngoài mạng nội bộ phải dùng https://. Hãy dùng HTTPS hoặc kết nối qua VPN."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

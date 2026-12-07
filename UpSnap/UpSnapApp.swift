@@ -37,6 +37,7 @@ struct UpSnapApp: App {
             // iOS có thể hỏi widget trước khi kịp đọc metadata App Intents (sau khi cài/cập nhật)
             // -> nút Control Center bị trống. Mỗi lần mở app, yêu cầu tải lại cho chắc.
             if phase == .active {
+                CredentialStore.shared.migrateLegacyStorage()
                 Task {
                     if session.isLoggedIn { await UpSnapClient().refreshSession() }
                     reloadAllDeviceWidgets()

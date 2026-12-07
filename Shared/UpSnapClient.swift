@@ -7,6 +7,7 @@ enum UpSnapError: LocalizedError {
     case invalidURL
     case server(status: Int, message: String)
     case badResponse
+    case insecureConnection
 
     var errorDescription: String? {
         switch self {
@@ -16,6 +17,7 @@ enum UpSnapError: LocalizedError {
         case .invalidURL: tr("Địa chỉ máy chủ không hợp lệ.")
         case let .server(status, message): tr("Lỗi \(status): \(message)")
         case .badResponse: tr("Phản hồi từ máy chủ không hợp lệ.")
+        case .insecureConnection: tr("Máy chủ ngoài mạng nội bộ phải dùng https://. Hãy dùng HTTPS hoặc kết nối qua VPN.")
         }
     }
 }
@@ -206,7 +208,14 @@ struct UpSnapClient: Sendable {
             request.setValue(token, forHTTPHeaderField: "Authorization")
         }
 
-        let (data, response) = try await Self.session.data(for: request)
+        let data: Data
+        let response: URLResponse
+        do {
+            (data, response) = try await Self.session.data(for: request)
+        } catch let error as URLError where error.code == .appTransportSecurityRequiresSecureConnection {
+            // ATS only allows plain HTTP on the local network (see NSAllowsLocalNetworking in Info.plist).
+            throw UpSnapError.insecureConnection
+        }
         guard let http = response as? HTTPURLResponse else { throw UpSnapError.badResponse }
         guard (200..<300).contains(http.statusCode) else {
             let message = (try? JSONDecoder().decode(PBErrorResponse.self, from: data))?.message
